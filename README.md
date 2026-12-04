@@ -1,6 +1,5 @@
 # BARIPLUS
 
-A local real-estate management system for a BSc CSE practicum. It uses plain HTML/CSS/JavaScript, Express, Node's built-in SQLite, JWT cookies, bcryptjs and local image storage. No external database or frontend build is required.
 
 
 ## Download for Windows
