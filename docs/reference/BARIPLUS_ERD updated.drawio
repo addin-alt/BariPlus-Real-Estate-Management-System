@@ -1,0 +1,1012 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="bariplus-chen" name="BARIPLUS | Chen entity relationship diagram">
+    <mxGraphModel dx="2880" dy="2145" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2880" pageHeight="2145" background="#ffffff" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" value="BARIPLUS entity relationship diagram" style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=43;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="45" y="25" width="1170" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Chen notation for the real estate management system" style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=23;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="47" y="91" width="1100" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="read-pairs" value="Read each pair beside its own entity." style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=22;fontFamily=Arial;fontStyle=1;align=right;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1810" y="30" width="1025" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="pair-key" value="(1, 1) exactly one    ·    (0, 1) zero or one    ·    (0, N) zero or many" style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=21;fontFamily=Arial;fontStyle=0;align=right;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1580" y="75" width="1255" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="categories" value="categories" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="categories">
+          <mxGeometry x="315" y="288" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-categories-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="categories">
+          <mxGeometry x="327" y="182" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-categories-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="a-categories-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-categories-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="categories">
+          <mxGeometry x="327" y="412" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-categories-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="a-categories-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-categories-nameKey" value="nameKey&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;unique&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="nameKey" modelFlag="UQ" owner="categories">
+          <mxGeometry x="41" y="228" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-categories-nameKey" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.109375;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="a-categories-nameKey">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-categories-name" value="name" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="name" modelFlag="" owner="categories">
+          <mxGeometry x="613" y="228" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-categories-name" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.109375;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="a-categories-name">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-categories-description" value="description" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="description" modelFlag="" owner="categories">
+          <mxGeometry x="41" y="366" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-categories-description" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.890625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="a-categories-description">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-categories-isActive" value="isActive" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="isActive" modelFlag="" owner="categories">
+          <mxGeometry x="613" y="366" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-categories-isActive" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="a-categories-isActive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="settings" value="siteSettings" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="siteSettings">
+          <mxGeometry x="315" y="623" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-settings-_id" value="&lt;u&gt;_id&lt;/u&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;fixed value “site”&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id = &quot;site&quot;" modelFlag="ID" owner="settings">
+          <mxGeometry x="327" y="517" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-settings-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="settings" target="a-settings-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-settings-dealListingId" value="dealListingId?&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="dealListingId?" modelFlag="REF" owner="settings">
+          <mxGeometry x="41" y="701" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-settings-dealListingId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.890625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="settings" target="a-settings-dealListingId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-settings-updatedAt" value="updatedAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="updatedAt" modelFlag="" owner="settings">
+          <mxGeometry x="613" y="701" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-settings-updatedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="settings" target="a-settings-updatedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="listings" value="listings" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="listings">
+          <mxGeometry x="1335" y="450" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="listings">
+          <mxGeometry x="1347" y="344" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-createdById" value="createdById&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdById" modelFlag="REF" owner="listings">
+          <mxGeometry x="1061" y="178" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-createdById" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-createdById">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-assignedAgentId" value="assignedAgentId?&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="assignedAgentId?" modelFlag="REF" owner="listings">
+          <mxGeometry x="1061" y="231" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-assignedAgentId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.0664062;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-assignedAgentId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-categoryId" value="categoryId&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="categoryId" modelFlag="REF" owner="listings">
+          <mxGeometry x="1061" y="284" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-categoryId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.1015625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-categoryId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-title" value="title" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="title" modelFlag="" owner="listings">
+          <mxGeometry x="1061" y="337" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-title" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.1367188;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-title">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-description" value="description" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="description" modelFlag="" owner="listings">
+          <mxGeometry x="1061" y="390" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-description" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-description">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-price" value="price" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="price" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="231" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-price" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-price">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-listingType" value="listingType" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="listingType" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="284" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-listingType" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.078125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-listingType">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-address" value="address" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="address" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="337" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-address" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-city" value="city" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="city" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="390" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-city" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-city">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-region" value="region" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="region" modelFlag="" owner="listings">
+          <mxGeometry x="1061" y="528" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-region" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-region">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-country" value="country" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="country" modelFlag="" owner="listings">
+          <mxGeometry x="1061" y="581" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-country" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-country">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-status" value="status" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="status" modelFlag="" owner="listings">
+          <mxGeometry x="1061" y="634" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-status" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.921875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-deletedAt" value="deletedAt?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="deletedAt?" modelFlag="" owner="listings">
+          <mxGeometry x="1061" y="687" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-deletedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-deletedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-details" value="details?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="details?" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="528" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-details" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.828125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-images" value="images[]" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="images[]" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="581" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-images-inner" value="" style="shape=ellipse;html=0;rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=1.35;movable=0;resizable=0;rotatable=0;editable=0;pointerEvents=0;collapsible=0;deletable=0;" vertex="1" parent="a-listings-images" connectable="0">
+          <mxGeometry x="4" y="4" width="178" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-images" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-images">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="634" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.921875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-listings-updatedAt" value="updatedAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="updatedAt" modelFlag="" owner="listings">
+          <mxGeometry x="1633" y="687" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-listings-updatedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.96875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="a-listings-updatedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="details" value="ListingDetails" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="ListingDetails">
+          <mxGeometry x="2355" y="288" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="details-inner" value="" style="shape=rectangle;html=0;rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=1.35;movable=0;resizable=0;rotatable=0;editable=0;pointerEvents=0;collapsible=0;deletable=0;" vertex="1" parent="details" connectable="0">
+          <mxGeometry x="5" y="5" width="200" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-rooms" value="rooms?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="rooms?" modelFlag="" owner="details">
+          <mxGeometry x="2367" y="182" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-rooms" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-rooms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-features" value="features[]" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="features[]" modelFlag="" owner="details">
+          <mxGeometry x="2367" y="412" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-features-inner" value="" style="shape=ellipse;html=0;rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=1.35;movable=0;resizable=0;rotatable=0;editable=0;pointerEvents=0;collapsible=0;deletable=0;" vertex="1" parent="a-details-features" connectable="0">
+          <mxGeometry x="4" y="4" width="178" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-features" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-features">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-bedrooms" value="bedrooms?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="bedrooms?" modelFlag="" owner="details">
+          <mxGeometry x="2081" y="175" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-bedrooms" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-bedrooms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-bathrooms" value="bathrooms?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="bathrooms?" modelFlag="" owner="details">
+          <mxGeometry x="2081" y="228" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-bathrooms" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-bathrooms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-areaSqFt" value="areaSqFt?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="areaSqFt?" modelFlag="" owner="details">
+          <mxGeometry x="2653" y="175" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-areaSqFt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-areaSqFt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-floor" value="floor?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="floor?" modelFlag="" owner="details">
+          <mxGeometry x="2653" y="228" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-floor" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-floor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-totalFloors" value="totalFloors?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="totalFloors?" modelFlag="" owner="details">
+          <mxGeometry x="2081" y="366" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-totalFloors" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-totalFloors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-parking" value="parking?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="parking?" modelFlag="" owner="details">
+          <mxGeometry x="2081" y="419" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-parking" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-parking">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-details-furnished" value="furnished?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="furnished?" modelFlag="" owner="details">
+          <mxGeometry x="2653" y="366" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-details-furnished" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="a-details-furnished">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="images" value="ListingImage" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="ListingImage">
+          <mxGeometry x="2355" y="623" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="images-inner" value="" style="shape=rectangle;html=0;rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=1.35;movable=0;resizable=0;rotatable=0;editable=0;pointerEvents=0;collapsible=0;deletable=0;" vertex="1" parent="images" connectable="0">
+          <mxGeometry x="5" y="5" width="200" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-_id" value="&lt;span style=&quot;border-bottom:1px dashed #000000&quot;&gt;_id&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;local key&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id (within listing)" modelFlag="ID" owner="images">
+          <mxGeometry x="2367" y="517" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-uploadedAt" value="uploadedAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="uploadedAt" modelFlag="" owner="images">
+          <mxGeometry x="2367" y="747" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-uploadedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-uploadedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-storageKey" value="storageKey" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="storageKey" modelFlag="" owner="images">
+          <mxGeometry x="2081" y="510" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-storageKey" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-storageKey">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-originalName" value="originalName" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="originalName" modelFlag="" owner="images">
+          <mxGeometry x="2081" y="563" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-originalName" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-originalName">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-mimeType" value="mimeType" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="mimeType" modelFlag="" owner="images">
+          <mxGeometry x="2653" y="510" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-mimeType" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-mimeType">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-sizeBytes" value="sizeBytes" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="sizeBytes" modelFlag="" owner="images">
+          <mxGeometry x="2653" y="563" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-sizeBytes" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-sizeBytes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-isCover" value="isCover" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="isCover" modelFlag="" owner="images">
+          <mxGeometry x="2081" y="701" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-isCover" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.890625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-isCover">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-images-sortOrder" value="sortOrder" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="sortOrder" modelFlag="" owner="images">
+          <mxGeometry x="2653" y="701" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-images-sortOrder" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="a-images-sortOrder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" value="refreshSessions" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="refreshSessions">
+          <mxGeometry x="315" y="963" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sessions-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="sessions">
+          <mxGeometry x="327" y="857" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-sessions-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="a-sessions-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sessions-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="sessions">
+          <mxGeometry x="327" y="1087" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-sessions-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="a-sessions-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sessions-accountId" value="accountId&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="accountId" modelFlag="REF" owner="sessions">
+          <mxGeometry x="41" y="903" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-sessions-accountId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.109375;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="a-sessions-accountId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sessions-tokenHash" value="tokenHash&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;unique&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="tokenHash" modelFlag="UQ" owner="sessions">
+          <mxGeometry x="613" y="903" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-sessions-tokenHash" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.109375;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="a-sessions-tokenHash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sessions-expiresAt" value="expiresAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="expiresAt" modelFlag="" owner="sessions">
+          <mxGeometry x="41" y="1041" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-sessions-expiresAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.890625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="a-sessions-expiresAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sessions-revokedAt" value="revokedAt?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="revokedAt?" modelFlag="" owner="sessions">
+          <mxGeometry x="613" y="1041" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-sessions-revokedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="a-sessions-revokedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="accounts" value="accounts" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="accounts">
+          <mxGeometry x="1335" y="1043" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="accounts">
+          <mxGeometry x="1061" y="877" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-emailKey" value="emailKey&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;unique&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="emailKey" modelFlag="UQ" owner="accounts">
+          <mxGeometry x="1061" y="930" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-emailKey" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.1015625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-emailKey">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-email" value="email" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="email" modelFlag="" owner="accounts">
+          <mxGeometry x="1061" y="983" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-email" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-email">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-firstName" value="firstName" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="firstName" modelFlag="" owner="accounts">
+          <mxGeometry x="1633" y="877" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-firstName" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-firstName">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-lastName" value="lastName" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="lastName" modelFlag="" owner="accounts">
+          <mxGeometry x="1633" y="930" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-lastName" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.1015625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-lastName">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-passwordHash" value="passwordHash" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="passwordHash" modelFlag="" owner="accounts">
+          <mxGeometry x="1633" y="983" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-passwordHash" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-passwordHash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-role" value="role" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="role" modelFlag="" owner="accounts">
+          <mxGeometry x="1061" y="1121" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-role" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-role">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-isActive" value="isActive" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="isActive" modelFlag="" owner="accounts">
+          <mxGeometry x="1061" y="1174" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-isActive" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.8984375;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-isActive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-phone" value="phone?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="phone?" modelFlag="" owner="accounts">
+          <mxGeometry x="1061" y="1227" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-phone" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-phone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-photoKey" value="photoKey?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="photoKey?" modelFlag="" owner="accounts">
+          <mxGeometry x="1633" y="1121" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-photoKey" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.828125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-photoKey">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="accounts">
+          <mxGeometry x="1633" y="1174" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.8984375;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-accounts-updatedAt" value="updatedAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="updatedAt" modelFlag="" owner="accounts">
+          <mxGeometry x="1633" y="1227" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-accounts-updatedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.96875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="a-accounts-updatedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="messages" value="internalMessages" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="internalMessages">
+          <mxGeometry x="2355" y="1043" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="messages">
+          <mxGeometry x="2367" y="937" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-senderId" value="senderId&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="senderId" modelFlag="REF" owner="messages">
+          <mxGeometry x="2081" y="930" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-senderId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-senderId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-recipientId" value="recipientId&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="recipientId" modelFlag="REF" owner="messages">
+          <mxGeometry x="2081" y="983" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-recipientId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-recipientId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-replyToId" value="replyToId?&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="replyToId?" modelFlag="REF" owner="messages">
+          <mxGeometry x="2653" y="930" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-replyToId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-replyToId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-subject" value="subject" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="subject" modelFlag="" owner="messages">
+          <mxGeometry x="2653" y="983" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-subject" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-subject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-body" value="body" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="body" modelFlag="" owner="messages">
+          <mxGeometry x="2081" y="1121" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-body" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-body">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="messages">
+          <mxGeometry x="2081" y="1174" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-messages-readAt" value="readAt?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="readAt?" modelFlag="" owner="messages">
+          <mxGeometry x="2653" y="1121" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-messages-readAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="a-messages-readAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="auditEvents" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="auditEvents">
+          <mxGeometry x="315" y="1343" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="audit">
+          <mxGeometry x="327" y="1237" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-occurredAt" value="occurredAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="occurredAt" modelFlag="" owner="audit">
+          <mxGeometry x="327" y="1467" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-occurredAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-occurredAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-actorId" value="actorId?&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="actorId?" modelFlag="REF" owner="audit">
+          <mxGeometry x="41" y="1230" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-actorId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-actorId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-action" value="action" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="action" modelFlag="" owner="audit">
+          <mxGeometry x="41" y="1283" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-action" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-action">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-targetType" value="targetType" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="targetType" modelFlag="" owner="audit">
+          <mxGeometry x="613" y="1283" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-targetType" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.109375;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-targetType">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-targetKey" value="targetKey" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="targetKey" modelFlag="" owner="audit">
+          <mxGeometry x="41" y="1421" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-targetKey" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.890625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-targetKey">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-audit-changes" value="changes" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="changes" modelFlag="" owner="audit">
+          <mxGeometry x="613" y="1421" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-audit-changes" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="a-audit-changes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="replies" value="enquiryReplies" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="enquiryReplies">
+          <mxGeometry x="2355" y="1418" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-replies-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="replies">
+          <mxGeometry x="2367" y="1312" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-replies-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="a-replies-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-replies-enquiryId" value="enquiryId&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="enquiryId" modelFlag="REF" owner="replies">
+          <mxGeometry x="2081" y="1358" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-replies-enquiryId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.109375;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="a-replies-enquiryId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-replies-authorId" value="authorId&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="authorId" modelFlag="REF" owner="replies">
+          <mxGeometry x="2653" y="1358" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-replies-authorId" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.109375;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="a-replies-authorId">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-replies-body" value="body" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="body" modelFlag="" owner="replies">
+          <mxGeometry x="2081" y="1496" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-replies-body" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.890625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="a-replies-body">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-replies-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="replies">
+          <mxGeometry x="2653" y="1496" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-replies-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="a-replies-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tasks" value="adminTasks" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="adminTasks">
+          <mxGeometry x="315" y="1808" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-updatedAt" value="updatedAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="updatedAt" modelFlag="" owner="tasks">
+          <mxGeometry x="327" y="1932" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-updatedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-updatedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="tasks">
+          <mxGeometry x="41" y="1695" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-createdById" value="createdById&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdById" modelFlag="REF" owner="tasks">
+          <mxGeometry x="41" y="1748" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-createdById" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-createdById">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-title" value="title" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="title" modelFlag="" owner="tasks">
+          <mxGeometry x="613" y="1695" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-title" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-title">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-description" value="description" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="description" modelFlag="" owner="tasks">
+          <mxGeometry x="613" y="1748" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-description" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-description">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-priority" value="priority" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="priority" modelFlag="" owner="tasks">
+          <mxGeometry x="41" y="1886" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-priority" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-priority">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-status" value="status" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="status" modelFlag="" owner="tasks">
+          <mxGeometry x="41" y="1939" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-status" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-dueAt" value="dueAt?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="dueAt?" modelFlag="" owner="tasks">
+          <mxGeometry x="613" y="1886" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-dueAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.828125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-dueAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-tasks-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="tasks">
+          <mxGeometry x="613" y="1939" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-tasks-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.96875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="a-tasks-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="content" value="siteContent" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="siteContent">
+          <mxGeometry x="1335" y="1808" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-updatedAt" value="updatedAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="updatedAt" modelFlag="" owner="content">
+          <mxGeometry x="1347" y="1932" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-updatedAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-updatedAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="content">
+          <mxGeometry x="1061" y="1642" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-key" value="key&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;unique&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="key" modelFlag="UQ" owner="content">
+          <mxGeometry x="1061" y="1695" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-key" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.1015625;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-updatedById" value="updatedById&lt;br&gt;&lt;span style=&quot;font-size:12px&quot;&gt;reference&lt;/span&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="updatedById" modelFlag="REF" owner="content">
+          <mxGeometry x="1061" y="1748" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-updatedById" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-updatedById">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-kind" value="kind" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="kind" modelFlag="" owner="content">
+          <mxGeometry x="1633" y="1642" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-kind" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-kind">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-title" value="title" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="title" modelFlag="" owner="content">
+          <mxGeometry x="1633" y="1695" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-title" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.1015625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-title">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-body" value="body" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="body" modelFlag="" owner="content">
+          <mxGeometry x="1633" y="1748" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-body" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-body">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-mediaKey" value="mediaKey?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="mediaKey?" modelFlag="" owner="content">
+          <mxGeometry x="1061" y="1886" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-mediaKey" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-mediaKey">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-icon" value="icon?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="icon?" modelFlag="" owner="content">
+          <mxGeometry x="1061" y="1939" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-icon" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.8984375;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-icon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-contactFields" value="contactFields?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="contactFields?" modelFlag="" owner="content">
+          <mxGeometry x="1061" y="1992" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-contactFields" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-contactFields">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-sortOrder" value="sortOrder" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="sortOrder" modelFlag="" owner="content">
+          <mxGeometry x="1633" y="1886" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-sortOrder" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.828125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-sortOrder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-content-isActive" value="isActive" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="isActive" modelFlag="" owner="content">
+          <mxGeometry x="1633" y="1939" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-content-isActive" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.96875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="a-content-isActive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="enquiries" value="contactEnquiries" style="shape=rectangle;perimeter=rectanglePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.8;fontFamily=Arial;fontColor=#000000;fontSize=22;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="entity" modelName="contactEnquiries">
+          <mxGeometry x="2355" y="1808" width="210" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-readAt" value="readAt?" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="readAt?" modelFlag="" owner="enquiries">
+          <mxGeometry x="2367" y="1932" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-readAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-readAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-_id" value="&lt;u&gt;_id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="_id" modelFlag="ID" owner="enquiries">
+          <mxGeometry x="2081" y="1695" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-_id" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.03125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-name" value="name" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="name" modelFlag="" owner="enquiries">
+          <mxGeometry x="2081" y="1748" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-name" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.171875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-name">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-email" value="email" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="email" modelFlag="" owner="enquiries">
+          <mxGeometry x="2653" y="1695" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-email" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.03125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-email">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-subject" value="subject" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="subject" modelFlag="" owner="enquiries">
+          <mxGeometry x="2653" y="1748" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-subject" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.171875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-subject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-body" value="body" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="body" modelFlag="" owner="enquiries">
+          <mxGeometry x="2081" y="1886" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-body" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.828125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-body">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-status" value="status" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="status" modelFlag="" owner="enquiries">
+          <mxGeometry x="2081" y="1939" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-status" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.96875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-enquiries-createdAt" value="createdAt" style="shape=ellipse;perimeter=ellipsePerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.45;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=0;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="attribute" modelName="createdAt" modelFlag="" owner="enquiries">
+          <mxGeometry x="2653" y="1886" width="186" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="field-a-enquiries-createdAt" value="" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.890625;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="a-enquiries-createdAt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r-category-of" value="classifies" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="classifies" originalRelationship="category-of">
+          <mxGeometry x="832" y="287.5" width="154" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-category-of-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.28125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="r-category-of">
+          <mxGeometry relative="1" as="geometry" x="-0.6901408">
+            <Array as="points">
+              <mxPoint x="1010" y="468" />
+              <mxPoint x="1010" y="320" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-category-of-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="categories" target="r-category-of">
+          <mxGeometry relative="1" as="geometry" x="-0.5114007">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-deal-link" value="features as&lt;br&gt;today’s deal" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="features as today’s deal" originalRelationship="deal-link">
+          <mxGeometry x="817" y="604" width="184" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-deal-link-b" value="(0, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.71875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="r-deal-link">
+          <mxGeometry relative="1" as="geometry" x="-0.6876268">
+            <Array as="points">
+              <mxPoint x="1010" y="496" />
+              <mxPoint x="1010" y="655" />
+            </Array>
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-deal-link-a" value="(0, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="settings" target="r-deal-link">
+          <mxGeometry relative="1" as="geometry" x="-0.4863014">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-embeds-details" value="embeds&lt;br&gt;details" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="embeds details" originalRelationship="embeds-details">
+          <mxGeometry x="1876" y="276" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="r-embeds-details-inner" value="" style="shape=rhombus;html=0;rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=1.35;movable=0;resizable=0;rotatable=0;editable=0;pointerEvents=0;collapsible=0;deletable=0;" vertex="1" parent="r-embeds-details" connectable="0">
+          <mxGeometry x="11" y="5" width="168" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-embeds-details-a" value="(0, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.28125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="r-embeds-details">
+          <mxGeometry relative="1" as="geometry" x="-0.6784969">
+            <Array as="points">
+              <mxPoint x="1870" y="468" />
+              <mxPoint x="1870" y="320" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-embeds-details-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="details" target="r-embeds-details">
+          <mxGeometry relative="1" as="geometry" x="-0.4809689">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-embeds-photo" value="embeds&lt;br&gt;photos" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="embeds photos" originalRelationship="embeds-photo">
+          <mxGeometry x="1876" y="611" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="r-embeds-photo-inner" value="" style="shape=rhombus;html=0;rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=1.35;movable=0;resizable=0;rotatable=0;editable=0;pointerEvents=0;collapsible=0;deletable=0;" vertex="1" parent="r-embeds-photo" connectable="0">
+          <mxGeometry x="11" y="5" width="168" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-embeds-photo-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.71875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="r-embeds-photo">
+          <mxGeometry relative="1" as="geometry" x="-0.6857143">
+            <Array as="points">
+              <mxPoint x="1870" y="496" />
+              <mxPoint x="1870" y="655" />
+            </Array>
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-embeds-photo-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="images" target="r-embeds-photo">
+          <mxGeometry relative="1" as="geometry" x="-0.4809689">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-listing-creator" value="creates" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="creates" originalRelationship="listing-creator">
+          <mxGeometry x="1298" y="766" width="128" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-listing-creator-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.1285714;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-listing-creator">
+          <mxGeometry relative="1" as="geometry" x="-0.5652174">
+            <mxPoint x="33" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-listing-creator-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.1285714;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="r-listing-creator">
+          <mxGeometry relative="1" as="geometry" x="-0.6190476">
+            <mxPoint x="33" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-listing-assignment" value="is assigned" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="is assigned" originalRelationship="listing-assignment">
+          <mxGeometry x="1441.5" y="766" width="153" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-listing-assignment-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.8714286;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-listing-assignment">
+          <mxGeometry relative="1" as="geometry" x="-0.5652174">
+            <mxPoint x="-33" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-listing-assignment-b" value="(0, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.8714286;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="listings" target="r-listing-assignment">
+          <mxGeometry relative="1" as="geometry" x="-0.6190476">
+            <mxPoint x="-33" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-owns-session" value="holds" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="holds" originalRelationship="owns-session">
+          <mxGeometry x="839" y="962.5" width="140" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-owns-session-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.28125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-owns-session">
+          <mxGeometry relative="1" as="geometry" x="-0.6350711">
+            <Array as="points">
+              <mxPoint x="1013" y="1061" />
+              <mxPoint x="1013" y="995" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-owns-session-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="sessions" target="r-owns-session">
+          <mxGeometry relative="1" as="geometry" x="-0.522293">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-records-action" value="initiates" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="initiates" originalRelationship="records-action">
+          <mxGeometry x="836.5" y="1342.5" width="145" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-records-action-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.71875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-records-action">
+          <mxGeometry relative="1" as="geometry" x="-0.7591869">
+            <Array as="points">
+              <mxPoint x="1013" y="1089" />
+              <mxPoint x="1013" y="1375" />
+            </Array>
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-records-action-b" value="(0, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="audit" target="r-records-action">
+          <mxGeometry relative="1" as="geometry" x="-0.5184591">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-sent-by" value="sends" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="sends" originalRelationship="sent-by">
+          <mxGeometry x="1878" y="965" width="144" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-sent-by-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.28125;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-sent-by">
+          <mxGeometry relative="1" as="geometry" x="-0.6101266">
+            <Array as="points">
+              <mxPoint x="1843" y="1061" />
+              <mxPoint x="1843" y="999" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-sent-by-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.28125;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="r-sent-by">
+          <mxGeometry relative="1" as="geometry" x="-0.6101266">
+            <Array as="points">
+              <mxPoint x="2057" y="1061" />
+              <mxPoint x="2057" y="999" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-received-by" value="receives" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="receives" originalRelationship="received-by">
+          <mxGeometry x="1878" y="1117" width="144" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-received-by-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.71875;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-received-by">
+          <mxGeometry relative="1" as="geometry" x="-0.6101266">
+            <Array as="points">
+              <mxPoint x="1843" y="1089" />
+              <mxPoint x="1843" y="1151" />
+            </Array>
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-received-by-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.71875;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="r-received-by">
+          <mxGeometry relative="1" as="geometry" x="-0.6101266">
+            <Array as="points">
+              <mxPoint x="2057" y="1089" />
+              <mxPoint x="2057" y="1151" />
+            </Array>
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-reply-parent" value="has replies" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="has replies" originalRelationship="reply-parent">
+          <mxGeometry x="2372" y="1229" width="176" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-reply-parent-a" value="original (0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.2142857;exitY=1;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="r-reply-parent">
+          <mxGeometry relative="1" as="geometry" x="0.5785124">
+            <Array as="points">
+              <mxPoint x="2400" y="1154" />
+              <mxPoint x="2343" y="1154" />
+              <mxPoint x="2343" y="1263" />
+            </Array>
+            <mxPoint x="-68" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-reply-parent-b" value="reply (0, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.7857143;exitY=1;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="messages" target="r-reply-parent">
+          <mxGeometry relative="1" as="geometry" x="0.5785124">
+            <Array as="points">
+              <mxPoint x="2520" y="1154" />
+              <mxPoint x="2577" y="1154" />
+              <mxPoint x="2577" y="1263" />
+            </Array>
+            <mxPoint x="68" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-enquiry-author" value="writes" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="writes" originalRelationship="enquiry-author">
+          <mxGeometry x="1881" y="1417.5" width="138" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-enquiry-author-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.8142857;exitY=1;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-enquiry-author">
+          <mxGeometry relative="1" as="geometry" x="-0.8774373">
+            <Array as="points">
+              <mxPoint x="1506" y="1450" />
+            </Array>
+            <mxPoint x="33" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-enquiry-author-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="r-enquiry-author">
+          <mxGeometry relative="1" as="geometry" x="-0.5535714">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-task-author" value="creates tasks" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="creates tasks" originalRelationship="task-author">
+          <mxGeometry x="836.5" y="1505" width="163" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-task-author-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.1857143;exitY=1;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-task-author">
+          <mxGeometry relative="1" as="geometry" x="-0.8910217">
+            <Array as="points">
+              <mxPoint x="1374" y="1540" />
+            </Array>
+            <mxPoint x="-33" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-task-author-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=0;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="tasks" target="r-task-author">
+          <mxGeometry relative="1" as="geometry" x="-0.9152666">
+            <Array as="points">
+              <mxPoint x="420" y="1540" />
+            </Array>
+            <mxPoint x="36" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-content-editor" value="last edits" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="last edits" originalRelationship="content-editor">
+          <mxGeometry x="1364.5" y="1559" width="151" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-content-editor-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="accounts" target="r-content-editor">
+          <mxGeometry relative="1" as="geometry" x="-0.6769912">
+            <mxPoint x="30" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-content-editor-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="content" target="r-content-editor">
+          <mxGeometry relative="1" as="geometry" x="-0.6759777">
+            <mxPoint x="32" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-enquiry-reply" value="has replies" style="shape=rhombus;perimeter=rhombusPerimeter;html=1;whiteSpace=nowrap;rounded=0;strokeColor=#000000;fillColor=#ffffff;strokeWidth=2.15;fontFamily=Arial;fontColor=#000000;fontSize=18.5;fontStyle=1;spacing=0;align=center;verticalAlign=middle;collapsible=0;recursiveResize=0;shadow=0;glass=0;container=0;" vertex="1" parent="1" connectable="1" chenKind="relationship" modelName="has replies" originalRelationship="enquiry-reply">
+          <mxGeometry x="2372" y="1603" width="176" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-enquiry-reply-b" value="(1, 1)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="replies" target="r-enquiry-reply">
+          <mxGeometry relative="1" as="geometry" x="-0.4049587">
+            <mxPoint x="36" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-enquiry-reply-a" value="(0, N)" style="noEdgeStyle=1;edgeStyle=none;orthogonalLoop=0;rounded=0;html=0;startArrow=none;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=17;fontColor=#000000;labelBackgroundColor=none;align=center;verticalAlign=middle;spacing=0;" edge="1" parent="1" source="enquiries" target="r-enquiry-reply">
+          <mxGeometry relative="1" as="geometry" x="-0.5766423">
+            <mxPoint x="36" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="shape-legend" value="Rectangles name entities. Ovals hold individual attributes. Diamonds name relationships." style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=20;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="45" y="2064" width="1475" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="weak-legend" value="Double rectangles and diamonds identify embedded records and their link to a listing." style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="45" y="2100" width="1480" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="key-legend" value="A solid underline marks an identifier. A dashed underline marks a key within one listing." style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1488" y="2064" width="1352" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="array-legend" value="Double ovals mark arrays. A question mark marks an optional field." style="text;html=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontSize=19;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;resizable=1;rounded=0;overflow=visible;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="1488" y="2100" width="1352" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
