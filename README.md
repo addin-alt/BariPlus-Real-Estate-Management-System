@@ -2,6 +2,22 @@
 
 A local real-estate management system for a BSc CSE practicum. It uses plain HTML/CSS/JavaScript, Express, Node's built-in SQLite, JWT cookies, bcryptjs and local image storage. No external database or frontend build is required.
 
+
+## Download for Windows
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/addin-alt/BariPlus-Real-Estate-Management-System/releases/download/v1.0.0/BARIPLUS-Windows-x64.zip)
+
+**Portable Edition | v1.0.0 | 37.6 MB**
+
+1. Download the portable ZIP.
+2. Extract all files.
+3. Double-click `START_BARIPLUS.bat`.
+4. The application opens in your default browser.
+
+No separate Node.js, SQLite, pnpm or Docker installation required.
+
+> Pre-release: Mac staging tests passed. Native Windows testing is pending.
+
 ## Run
 
 Install Node 24+ and pnpm, then run:
