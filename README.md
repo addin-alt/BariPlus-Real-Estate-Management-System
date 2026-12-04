@@ -1,12 +1,9 @@
 <div align="center">
-  <img src="frontend/assets/hero-architecture.jpg" alt="Contemporary architecture — BARIPLUS illustrative demo imagery" width="100%" />
   <h1>BARIPLUS</h1>
   <h3>Real Estate Management System</h3>
   <p><em>Space to live. Room to grow.</em></p>
-  <p>A full-stack property discovery and management platform built for a BSc CSE academic practicum.</p>
   <a href="https://github.com/addin-alt/BariPlus-Real-Estate-Management-System/releases/download/v1.0.0/BARIPLUS-Windows-x64.zip"><img src="https://img.shields.io/badge/DOWNLOAD_FOR_WINDOWS-x64_PORTABLE-1266B4?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows x64" /></a>
   <a href="https://github.com/addin-alt/BariPlus-Real-Estate-Management-System/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-F0C477?style=for-the-badge&logo=github&logoColor=black" alt="Release v1.0.0" /></a>
-  <p><sub>37.6 MB &nbsp;·&nbsp; One-click launcher &nbsp;·&nbsp; Offline runtime &nbsp;·&nbsp; Pre-release</sub></p>
   <p>
     <img src="https://img.shields.io/badge/Node.js-24%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 24+" />
     <img src="https://img.shields.io/badge/Express.js-5-222222?style=flat-square&logo=express&logoColor=white" alt="Express.js 5" />
