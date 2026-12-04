@@ -253,7 +253,7 @@ Stop the server before copying the complete `backend/data/` directory to a secur
 
 <div align="center">
   <strong>BARIPLUS</strong><br/>
-  <sub>Designed for a BSc CSE academic practicum · Built with a lightweight full-stack architecture</sub>
+  <sub>Designed and Built with a lightweight full-stack architecture</sub>
   <br/><br/>
   <a href="https://github.com/addin-alt/BariPlus-Real-Estate-Management-System/releases/tag/v1.0.0">Release v1.0.0</a> &nbsp;·&nbsp; <a href="#quick-start">Get Started</a> &nbsp;·&nbsp; <a href="#documentation">Project Documentation</a>
 </div>
